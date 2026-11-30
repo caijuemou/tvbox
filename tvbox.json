@@ -1,5 +1,5 @@
 {
-    "spider": "./jar/spider.jar;md5;62c4d3d61fb1b3c5d3ce8fad3a6d966c",
+    "spider": "./jar/spider.jar;md5;3869d9bafa3b567870dcd038b0ed336b",
     "lives": [
         {
             "name": "migu",
@@ -140,6 +140,20 @@
             "quickSearch": 1,
             "filterable": 0,
             "changeable": 1
+        },
+        {
+            "key": "ACFun",
+            "name": "ACFun • 合集",
+            "type": 3,
+            "api": "csp_ACFun",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "changeable": 0,
+            "style": {
+                "type": "rect",
+                "ratio": 1.433
+            }
         },
         {
             "key": "看剧",
