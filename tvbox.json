@@ -1,5 +1,5 @@
 {
-    "spider": "./jar/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
+    "spider": "./jar/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
     "lives": [
         {
             "name": "live",
@@ -551,7 +551,7 @@
             "key": "电影天堂",
             "name": "影视 • 电影天堂",
             "type": 1,
-            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+            "api": "https://api.dyttcj.com/api.php/provide/vod",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -577,7 +577,7 @@
             "key": "量子",
             "name": "影视 • 量子[直连]",
             "type": 1,
-            "api": "https://cj.lziapi.com/api.php/provide/vod/",
+            "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
             "categories": [
                 "动作片",
@@ -645,7 +645,7 @@
             "key": "索尼",
             "name": "影视 • 索尼[直连]",
             "type": 0,
-            "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+            "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
             "searchable": 1,
             "categories": [
                 "动作片",
@@ -680,7 +680,7 @@
             "key": "U酷资源風",
             "name": "影视 • 尤酷[直连]",
             "type": 1,
-            "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
+            "api": "https://api.ukuapi88.com/api.php/provide/vod/",
             "searchable": 1,
             "categories": [
                 "综艺",
@@ -771,7 +771,7 @@
             "key": "率率",
             "name": "影视 • 率率[直连]",
             "type": 1,
-            "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+            "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 1,
@@ -825,7 +825,7 @@
             "key": "暴風",
             "name": "影视 • 暴風[直连]",
             "type": 1,
-            "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+            "api": "https://apibfzy.com/api.php/provide/vod/",
             "searchable": 1,
             "changeable": 1
         },
