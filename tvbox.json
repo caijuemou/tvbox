@@ -1,5 +1,5 @@
 {
-    "spider": "./jar/spider.jar;md5;ac635ea1564b1ca2d5ab6b65b0c4c3b9",
+    "spider": "./jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c",
     "lives": [
         {
             "name": "live",
